@@ -1,2 +1,2 @@
-# Kzky-Works.github.io-
+# kzky-works.github.io
 GoogleAdMob
